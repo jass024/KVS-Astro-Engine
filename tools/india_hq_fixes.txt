@@ -1,0 +1,92 @@
+# District headquarters that tools/build_india_places.py cannot match by name alone.
+#
+# match | Wikipedia name | GeoNames name | lat | lon | correct state [| headquarters named differently in the district list]
+#   The GeoNames town with that name within 5 km of lat/lon is the headquarters. The place list
+#   shows the Wikipedia name and keeps the GeoNames spelling as a search alias ("-" keeps the
+#   GeoNames name). The state column corrects GeoNames where it files a town under the wrong
+#   state (Nimach, Likabali, Phek) or under the state before a split.
+# keep | GeoNames name
+#   Show the GeoNames name instead, because it is the name people use (the Wikipedia name
+#   becomes the alias): Anantapur, not Ananthapuramu; Mohali, not Sahibzada Ajit Singh Nagar.
+#   This also applies to headquarters matched by name (Tiruvannamalai, not Tiruvannaamalai).
+# drop | GeoNames name | lat | lon | reason
+#   A GeoNames entry that duplicates a headquarters at the wrong spot; it is left out of the list.
+# A headquarters named here is taken from here only, never also matched by name.
+# extra | name | state | lat | lon | source
+#   Headquarters missing from GeoNames, with the coordinates shown in their Wikipedia article.
+#
+# Checked 28 Nov 2026. No coordinates found: Napangphung (Bichom, Arunachal Pradesh) and Sankardev
+# Nagar (Hojai, Assam; its Wikipedia article gives none, and Hojai town is in the list). The Delhi
+# district offices at Vasant Vihar and Rajouri Garden are not separate towns (use New Delhi / Delhi).
+
+match | Ananthapuramu | Anantapur | 14.6778 | 77.6081 | Andhra Pradesh
+match | Dantewada | Dantewara | 18.8888 | 81.3507 | Chhattisgarh
+match | Mohla | Mohala | 20.5830 | 80.7464 | Chhattisgarh
+match | Keylong | Kyelang | 32.5717 | 77.0245 | Himachal Pradesh
+match | Chikkaballapur | Chik Ballapur | 13.4351 | 77.7279 | Karnataka
+match | Ramanagara | Closepet | 12.7218 | 77.2815 | Karnataka | Bengaluru South
+match | Buldhana | Buldana | 20.5293 | 76.1846 | Maharashtra
+match | Neemuch | Nimach | 24.4595 | 74.8663 | Madhya Pradesh
+match | Baghmara | Baghamara | 25.1895 | 90.6479 | Meghalaya
+match | Chumoukedima | Chumukedima | 25.8248 | 93.7759 | Nagaland
+match | Shamator | Shamtorr | 26.0595 | 94.8799 | Nagaland
+match | Phek | Phek | 25.6667 | 94.5000 | Nagaland
+match | Likabali | Likabali | 27.6606 | 94.6926 | Arunachal Pradesh
+match | Sahibzada Ajit Singh Nagar | Mohali | 30.6800 | 76.7221 | Punjab
+match | Sri Muktsar Sahib | Muktsar | 30.4743 | 74.5166 | Punjab
+match | Khairthal | Khairtal | 27.8043 | 76.6386 | Rajasthan
+match | Virudhunagar | Virudunagar | 9.5851 | 77.9579 | Tamil Nadu
+match | Kamareddy | Kamareddi | 18.3200 | 78.3418 | Telangana
+match | Mahabubabad | Mahbubabad | 17.5973 | 80.0021 | Telangana
+match | Sircilla | Sirsilla | 18.3887 | 78.8105 | Telangana
+match | Sangareddy | Sangareddi | 17.6248 | 78.0867 | Telangana
+match | Nagarkurnool | Nagar Karnul | 16.4821 | 78.3247 | Telangana
+match | - | Bhinga | 27.7028 | 81.9343 | Uttar Pradesh | Shravasti
+match | Budgam | Badgam | 34.0152 | 74.7207 | Jammu and Kashmir
+match | Rajouri | Rajaori | 33.3753 | 74.3092 | Jammu and Kashmir
+match | Padum | Padam | 33.4666 | 76.8849 | Ladakh
+match | Sadar Bazaar | Sadr Bazar | 28.6581 | 77.2123 | Delhi
+match | Mangaldoi | Mangaldai | 26.4421 | 92.0305 | Assam
+match | Sahebganj | Sahibganj | 25.2443 | 87.6348 | Jharkhand
+match | Bagalkote | Bagalkot | 16.1867 | 75.6961 | Karnataka
+match | Tarn Taran Sahib | Tarn Taran | 31.4519 | 74.9278 | Punjab
+# Hamren: GeoNames has two points; Wikipedia's 25.9233, 92.6083 is 1.5 km from the district-seat
+# point and 9 km from the other, which is dropped.
+match | Hamren | Hamren | 25.9233 | 92.6083 | Assam
+# The next two: Wikipedia's coordinates, within 1 km of these GeoNames points. GeoNames' bigger
+# entries ("Jining" for Aalo, "Tehri" for New Tehri) sit 5-7 km away; old Tehri stays in the list.
+match | Aalo | Along | 28.1707 | 94.7995 | Arunachal Pradesh
+match | New Tehri | New Tehri | 30.3770 | 78.4374 | Uttarakhand
+
+keep | Anantapur
+keep | Mohali
+keep | Muktsar
+keep | Sahibganj
+keep | Tarn Taran
+keep | Tiruvannamalai
+# Official names after renaming, where the district list still uses the old one (the old name stays an alias).
+keep | Belagavi
+keep | Mysuru
+keep | Mangaluru
+keep | Shivamogga
+keep | Vijayapura
+keep | Narmadapuram
+keep | Ahilyanagar
+keep | Dharashiv
+
+extra | Kajalgaon | Assam | 26.4742 | 90.5644 | https://en.wikipedia.org/wiki/Kajalgaon
+extra | Porompat | Manipur | 24.8132 | 93.9648 | https://en.wikipedia.org/wiki/Porompat
+extra | Lamphelpat | Manipur | 24.8251 | 93.9090 | https://en.wikipedia.org/wiki/Lamphelpat
+extra | Noney | Manipur | 24.7842 | 93.6035 | https://en.wikipedia.org/wiki/Noney
+extra | Senapati | Manipur | 25.2712 | 94.0274 | https://en.wikipedia.org/wiki/Senapati,_Manipur
+extra | Boudh | Odisha | 20.8400 | 84.3200 | https://en.wikipedia.org/wiki/Boudhagada
+extra | Car Nicobar | Andaman and Nicobar | 9.1700 | 92.7800 | https://en.wikipedia.org/wiki/Car_Nicobar
+extra | Nyoma | Ladakh | 33.2059 | 78.6484 | https://en.wikipedia.org/wiki/Nyoma
+extra | Painavu | Kerala | 9.8537 | 76.9476 | https://en.wikipedia.org/wiki/Painavu
+extra | Nand Nagri | Delhi | 28.6973 | 77.3077 | https://en.wikipedia.org/wiki/Nand_Nagri
+extra | Champhai | Mizoram | 23.4560 | 93.3290 | https://en.wikipedia.org/wiki/Champhai
+extra | Peren | Nagaland | 25.5540 | 93.7406 | https://en.wikipedia.org/wiki/Peren,_Nagaland
+extra | Fatehgarh Sahib | Punjab | 30.6472 | 76.3931 | https://en.wikipedia.org/wiki/Fatehgarh_Sahib
+
+drop | Jining | 28.2163 | 94.8539 | Aalo under another name, 7 km off (same 2011 population, 20,684)
+drop | Ngur | 23.5380 | 93.3732 | Champhai under another name, 10 km off (same 2011 population, 32,734)

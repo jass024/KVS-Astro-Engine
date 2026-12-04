@@ -1,0 +1,791 @@
+# Indian districts and their headquarters, from https://en.wikipedia.org/wiki/List_of_districts_in_India
+# (district tables as read on 28 Nov 2026; the page says "as of 9 December 2025"). Format: State | District | Headquarters
+Andhra Pradesh | Alluri Sitharama Raju | Paderu
+Andhra Pradesh | Anakapalli | Anakapalli
+Andhra Pradesh | Ananthapuramu | Ananthapuramu
+Andhra Pradesh | Annamayya | Madanapalle
+Andhra Pradesh | Bapatla | Bapatla
+Andhra Pradesh | Chittoor | Chittoor
+Andhra Pradesh | Dr. B.R. Ambedkar Konaseema | Amalapuram
+Andhra Pradesh | East Godavari | Rajamahendravaram
+Andhra Pradesh | Eluru | Eluru
+Andhra Pradesh | Guntur | Guntur
+Andhra Pradesh | Kakinada | Kakinada
+Andhra Pradesh | Krishna | Machilipatnam
+Andhra Pradesh | Kurnool | Kurnool
+Andhra Pradesh | Nandyal | Nandyal
+Andhra Pradesh | Nellore | Nellore
+Andhra Pradesh | NTR | Vijayawada
+Andhra Pradesh | Palnadu | Narasaraopet
+Andhra Pradesh | Parvathipuram Manyam | Parvathipuram
+Andhra Pradesh | Prakasam | Ongole
+Andhra Pradesh | Srikakulam | Srikakulam
+Andhra Pradesh | Sri Sathya Sai | Puttaparthi
+Andhra Pradesh | Tirupati | Tirupati
+Andhra Pradesh | Visakhapatnam | Visakhapatnam
+Andhra Pradesh | Vizianagaram | Vizianagaram
+Andhra Pradesh | West Godavari | Bhimavaram
+Andhra Pradesh | YSR Kadapa | Kadapa
+Andhra Pradesh | Polavaram | Rampachodavaram
+Andhra Pradesh | Markapuram | Markapuram
+Arunachal Pradesh | Anjaw | Hawai
+Arunachal Pradesh | Changlang | Changlang
+Arunachal Pradesh | East Kameng | Seppa
+Arunachal Pradesh | East Siang | Pasighat
+Arunachal Pradesh | Kamle | Raga
+Arunachal Pradesh | Kra Daadi | Palin
+Arunachal Pradesh | Kurung Kumey | Koloriang
+Arunachal Pradesh | Lepa Rada | Basar
+Arunachal Pradesh | Lohit | Tezu
+Arunachal Pradesh | Longding | Longding
+Arunachal Pradesh | Lower Dibang Valley | Roing
+Arunachal Pradesh | Lower Siang | Likabali
+Arunachal Pradesh | Lower Subansiri | Ziro
+Arunachal Pradesh | Namsai | Namsai
+Arunachal Pradesh | Pakke-Kessang | Lemmi
+Arunachal Pradesh | Papum Pare | Yupia
+Arunachal Pradesh | Shi Yomi | Tato
+Arunachal Pradesh | Siang | Boleng
+Arunachal Pradesh | Tawang | Tawang
+Arunachal Pradesh | Tirap | Khonsa
+Arunachal Pradesh | Upper Dibang Valley | Anini
+Arunachal Pradesh | Upper Siang | Yingkiong
+Arunachal Pradesh | Upper Subansiri | Daporijo
+Arunachal Pradesh | West Kameng | Bomdila
+Arunachal Pradesh | West Siang | Aalo
+Arunachal Pradesh | Keyi Panyor | Yachuli
+Arunachal Pradesh | Bichom | Napangphung
+Assam | Baksa | Mushalpur
+Assam | Bajali | Pathsala
+Assam | Barpeta | Barpeta
+Assam | Biswanath | Biswanath Chariali
+Assam | Bongaigaon | Bongaigaon
+Assam | Cachar | Silchar
+Assam | Charaideo | Sonari
+Assam | Chirang | Kajalgaon
+Assam | Darrang | Mangaldoi
+Assam | Dhemaji | Dhemaji
+Assam | Dhubri | Dhubri
+Assam | Dibrugarh | Dibrugarh
+Assam | Dima Hasao | Haflong
+Assam | Goalpara | Goalpara
+Assam | Golaghat | Golaghat
+Assam | Hailakandi | Hailakandi
+Assam | Hojai | Sankardev Nagar
+Assam | Jorhat | Jorhat
+Assam | Kamrup | Amingaon
+Assam | Kamrup Metropolitan | Guwahati
+Assam | Karbi Anglong | Diphu
+Assam | Karimganj | Karimganj
+Assam | Kokrajhar | Kokrajhar
+Assam | Lakhimpur | North Lakhimpur
+Assam | Majuli | Garamur
+Assam | Morigaon | Marigaon
+Assam | Nagaon | Nagaon
+Assam | Nalbari | Nalbari
+Assam | Sivasagar | Sibsagar
+Assam | Sonitpur | Tezpur
+Assam | South Salmara-Mankachar | Hatsingimari
+Assam | Tamulpur | Tamulpur
+Assam | Tinsukia | Tinsukia
+Assam | Udalguri | Udalguri
+Assam | West Karbi Anglong | Hamren
+Bihar | Araria | Araria
+Bihar | Arwal | Arwal
+Bihar | Aurangabad | Aurangabad
+Bihar | Banka | Banka
+Bihar | Begusarai | Begusarai
+Bihar | Bhagalpur | Bhagalpur
+Bihar | Bhojpur | Arrah
+Bihar | Buxar | Buxar
+Bihar | Darbhanga | Darbhanga
+Bihar | East Champaran | Motihari
+Bihar | Gaya | Gaya
+Bihar | Gopalganj | Gopalganj
+Bihar | Jamui | Jamui
+Bihar | Jehanabad | Jehanabad
+Bihar | Kaimur | Bhabua
+Bihar | Katihar | Katihar
+Bihar | Khagaria | Khagaria
+Bihar | Kishanganj | Kishanganj
+Bihar | Lakhisarai | Lakhisarai
+Bihar | Madhepura | Madhepura
+Bihar | Madhubani | Madhubani
+Bihar | Munger | Munger
+Bihar | Muzaffarpur | Muzaffarpur
+Bihar | Nalanda | Bihar Sharif
+Bihar | Nawada | Nawada
+Bihar | Patna | Patna
+Bihar | Purnia | Purnia
+Bihar | Rohtas | Sasaram
+Bihar | Saharsa | Saharsa
+Bihar | Samastipur | Samastipur
+Bihar | Saran | Chhapra
+Bihar | Sheikhpura | Sheikhpura
+Bihar | Sheohar | Sheohar
+Bihar | Sitamarhi | Sitamarhi
+Bihar | Siwan | Siwan
+Bihar | Supaul | Supaul
+Bihar | Vaishali | Hajipur
+Bihar | West Champaran | Bettiah
+Chhattisgarh | Balod | Balod
+Chhattisgarh | Baloda Bazar | Baloda Bazar
+Chhattisgarh | Balrampur-Ramanujganj | Balrampur
+Chhattisgarh | Bastar | Jagdalpur
+Chhattisgarh | Bemetara | Bemetara
+Chhattisgarh | Bijapur | Bijapur
+Chhattisgarh | Bilaspur | Bilaspur
+Chhattisgarh | Dantewada | Dantewada
+Chhattisgarh | Dhamtari | Dhamtari
+Chhattisgarh | Durg | Durg
+Chhattisgarh | Gariaband | Gariaband
+Chhattisgarh | Gaurela-Pendra-Marwahi | Gaurela
+Chhattisgarh | Janjgir-Champa | Janjgir
+Chhattisgarh | Jashpur | Jashpur Nagar
+Chhattisgarh | Kabirdham | Kawardha
+Chhattisgarh | Kanker | Kanker
+Chhattisgarh | Khairagarh-Chhuikhadan-Gandai | Khairagarh
+Chhattisgarh | Kondagaon | Kondagaon
+Chhattisgarh | Korba | Korba
+Chhattisgarh | Korea | Baikunthpur
+Chhattisgarh | Mahasamund | Mahasamund
+Chhattisgarh | Manendragarh-Chirmiri-Bharatpur | Manendragarh
+Chhattisgarh | Mohla-Manpur-Ambagarh Chowki | Mohla
+Chhattisgarh | Mungeli | Mungeli
+Chhattisgarh | Narayanpur | Narayanpur
+Chhattisgarh | Raigarh | Raigarh
+Chhattisgarh | Raipur | Raipur
+Chhattisgarh | Rajnandgaon | Rajnandgaon
+Chhattisgarh | Sarangarh-Bilaigarh | Sarangarh
+Chhattisgarh | Sakti | Sakti
+Chhattisgarh | Sukma | Sukma
+Chhattisgarh | Surajpur | Surajpur
+Chhattisgarh | Surguja | Ambikapur
+Goa | North Goa | Panaji
+Goa | South Goa | Margao
+Goa | Kushavati | Quepem
+Gujarat | Ahmedabad | Ahmedabad
+Gujarat | Amreli | Amreli
+Gujarat | Anand | Anand
+Gujarat | Aravalli | Modasa
+Gujarat | Banaskantha | Palanpur
+Gujarat | Bharuch | Bharuch
+Gujarat | Bhavnagar | Bhavnagar
+Gujarat | Botad | Botad
+Gujarat | Chhota Udaipur | Chhota Udaipur
+Gujarat | Dahod | Dahod
+Gujarat | Dang | Ahwa
+Gujarat | Devbhumi Dwarka | Khambhalia
+Gujarat | Gandhinagar | Gandhinagar
+Gujarat | Gir Somnath | Veraval
+Gujarat | Jamnagar | Jamnagar
+Gujarat | Junagadh | Junagadh
+Gujarat | Kheda | Nadiad
+Gujarat | Kutch | Bhuj
+Gujarat | Mahisagar | Lunavada
+Gujarat | Mehsana | Mehsana
+Gujarat | Morbi | Morbi
+Gujarat | Narmada | Rajpipla
+Gujarat | Navsari | Navsari
+Gujarat | Panchmahal | Godhra
+Gujarat | Patan | Patan
+Gujarat | Porbandar | Porbandar
+Gujarat | Rajkot | Rajkot
+Gujarat | Sabarkantha | Himatnagar
+Gujarat | Surat | Surat
+Gujarat | Surendranagar | Surendranagar
+Gujarat | Tapi | Vyara
+Gujarat | Vadodara | Vadodara
+Gujarat | Valsad | Valsad
+Gujarat | Vav-Tharad | Tharad
+Haryana | Ambala | Ambala
+Haryana | Bhiwani | Bhiwani
+Haryana | Charkhi Dadri | Charkhi Dadri
+Haryana | Faridabad | Faridabad
+Haryana | Fatehabad | Fatehabad
+Haryana | Gurugram | Gurugram
+Haryana | Hisar | Hisar
+Haryana | Jhajjar | Jhajjar
+Haryana | Jind | Jind
+Haryana | Kaithal | Kaithal
+Haryana | Karnal | Karnal
+Haryana | Kurukshetra | Kurukshetra
+Haryana | Mahendragarh | Narnaul
+Haryana | Nuh | Nuh
+Haryana | Palwal | Palwal
+Haryana | Panchkula | Panchkula
+Haryana | Panipat | Panipat
+Haryana | Rewari | Rewari
+Haryana | Rohtak | Rohtak
+Haryana | Sirsa | Sirsa
+Haryana | Sonipat | Sonipat
+Haryana | Yamunanagar | Yamunanagar
+Haryana | Hansi | Hansi
+Himachal Pradesh | Bilaspur | Bilaspur
+Himachal Pradesh | Chamba | Chamba
+Himachal Pradesh | Hamirpur | Hamirpur
+Himachal Pradesh | Kangra | Dharamshala
+Himachal Pradesh | Kinnaur | Reckong Peo
+Himachal Pradesh | Kullu | Kullu
+Himachal Pradesh | Lahaul and Spiti | Keylong
+Himachal Pradesh | Mandi | Mandi
+Himachal Pradesh | Shimla | Shimla
+Himachal Pradesh | Sirmaur | Nahan
+Himachal Pradesh | Solan | Solan
+Himachal Pradesh | Una | Una
+Jharkhand | Bokaro | Bokaro
+Jharkhand | Chatra | Chatra
+Jharkhand | Deoghar | Deoghar
+Jharkhand | Dhanbad | Dhanbad
+Jharkhand | Dumka | Dumka
+Jharkhand | East Singhbhum | Jamshedpur
+Jharkhand | Garhwa | Garhwa
+Jharkhand | Giridih | Giridih
+Jharkhand | Godda | Godda
+Jharkhand | Gumla | Gumla
+Jharkhand | Hazaribag | Hazaribag
+Jharkhand | Jamtara | Jamtara
+Jharkhand | Khunti | Khunti
+Jharkhand | Koderma | Koderma
+Jharkhand | Latehar | Latehar
+Jharkhand | Lohardaga | Lohardaga
+Jharkhand | Pakur | Pakur
+Jharkhand | Palamu | Daltonganj
+Jharkhand | Ramgarh | Ramgarh
+Jharkhand | Ranchi | Ranchi
+Jharkhand | Sahibganj | Sahebganj
+Jharkhand | Seraikela-Kharsawan | Seraikela
+Jharkhand | Simdega | Simdega
+Jharkhand | West Singhbhum | Chaibasa
+Karnataka | Bagalkot | Bagalkote
+Karnataka | Ballari | Ballari
+Karnataka | Belagavi | Belgaum
+Karnataka | Bangalore Rural | Bangalore
+Karnataka | Bangalore Urban | Bangalore
+Karnataka | Bidar | Bidar
+Karnataka | Chamarajanagar | Chamarajanagar
+Karnataka | Chikkaballapur | Chikkaballapur
+Karnataka | Chikmagalur | Chikmagalur
+Karnataka | Chitradurga | Chitradurga
+Karnataka | Dakshina Kannada | Mangalore
+Karnataka | Davanagere | Davangere
+Karnataka | Dharwad | Dharwad
+Karnataka | Gadaga | Gadag-Betageri
+Karnataka | Kalaburagi | Kalaburagi
+Karnataka | Hassan | Hassan
+Karnataka | Haveri | Haveri
+Karnataka | Kodagu | Madikeri
+Karnataka | Kolar | Kolar
+Karnataka | Koppal | Koppal
+Karnataka | Mandya | Mandya
+Karnataka | Mysore | Mysore
+Karnataka | Raichur | Raichur
+Karnataka | Bengaluru South | Bengaluru South
+Karnataka | Shimoga | Shimoga
+Karnataka | Tumakuru | Tumakuru
+Karnataka | Udupi | Udupi
+Karnataka | Uttara Kannada | Karwar
+Karnataka | Vijayanagara | Hospete
+Karnataka | Bijapur | Bijapur
+Karnataka | Yadgir | Yadgir
+Kerala | Alappuzha | Alappuzha
+Kerala | Ernakulam | Kakkanad
+Kerala | Idukki | Painavu
+Kerala | Kannur | Kannur
+Kerala | Kasaragod | Kasaragod
+Kerala | Kollam | Kollam
+Kerala | Kottayam | Kottayam
+Kerala | Kozhikode | Kozhikode
+Kerala | Malappuram | Malappuram
+Kerala | Palakkad | Palakkad
+Kerala | Pathanamthitta | Pathanamthitta
+Kerala | Thiruvananthapuram | Thiruvananthapuram
+Kerala | Thrissur | Thrissur
+Kerala | Wayanad | Kalpetta
+Madhya Pradesh | Agar Malwa | Agar
+Madhya Pradesh | Alirajpur | Alirajpur
+Madhya Pradesh | Anuppur | Anuppur
+Madhya Pradesh | Ashoknagar | Ashoknagar
+Madhya Pradesh | Balaghat | Balaghat
+Madhya Pradesh | Barwani | Barwani
+Madhya Pradesh | Betul | Betul
+Madhya Pradesh | Bhind | Bhind
+Madhya Pradesh | Bhopal | Bhopal
+Madhya Pradesh | Burhanpur | Burhanpur
+Madhya Pradesh | Chhatarpur | Chhatarpur
+Madhya Pradesh | Chhindwara | Chhindwara
+Madhya Pradesh | Damoh | Damoh
+Madhya Pradesh | Datia | Datia
+Madhya Pradesh | Dewas | Dewas
+Madhya Pradesh | Dhar | Dhar
+Madhya Pradesh | Dindori | Dindori
+Madhya Pradesh | Guna | Guna
+Madhya Pradesh | Gwalior | Gwalior
+Madhya Pradesh | Harda | Harda
+Madhya Pradesh | Hoshangabad | Hoshangabad
+Madhya Pradesh | Indore | Indore
+Madhya Pradesh | Jabalpur | Jabalpur
+Madhya Pradesh | Jhabua | Jhabua
+Madhya Pradesh | Katni | Katni
+Madhya Pradesh | Khandwa | Khandwa
+Madhya Pradesh | Khargone | Khargone
+Madhya Pradesh | Maihar | Maihar
+Madhya Pradesh | Mandla | Mandla
+Madhya Pradesh | Mandsaur | Mandsaur
+Madhya Pradesh | Mauganj | Mauganj
+Madhya Pradesh | Morena | Morena
+Madhya Pradesh | Narsinghpur | Narsinghpur
+Madhya Pradesh | Neemuch | Neemuch
+Madhya Pradesh | Niwari | Niwari
+Madhya Pradesh | Panna | Panna
+Madhya Pradesh | Pandhurna | Pandhurna
+Madhya Pradesh | Raisen | Raisen
+Madhya Pradesh | Rajgarh | Rajgarh
+Madhya Pradesh | Ratlam | Ratlam
+Madhya Pradesh | Rewa | Rewa
+Madhya Pradesh | Sagar | Sagar
+Madhya Pradesh | Satna | Satna
+Madhya Pradesh | Sehore | Sehore
+Madhya Pradesh | Seoni | Seoni
+Madhya Pradesh | Shahdol | Shahdol
+Madhya Pradesh | Shajapur | Shajapur
+Madhya Pradesh | Sheopur | Sheopur
+Madhya Pradesh | Shivpuri | Shivpuri
+Madhya Pradesh | Sidhi | Sidhi
+Madhya Pradesh | Singrauli | Waidhan
+Madhya Pradesh | Tikamgarh | Tikamgarh
+Madhya Pradesh | Ujjain | Ujjain
+Madhya Pradesh | Umaria | Umaria
+Madhya Pradesh | Vidisha | Vidisha
+Maharashtra | Ahmednagar | Ahmednagar
+Maharashtra | Akola | Akola
+Maharashtra | Amravati | Amravati
+Maharashtra | Aurangabad | Aurangabad
+Maharashtra | Beed | Beed
+Maharashtra | Bhandara | Bhandara
+Maharashtra | Buldhana | Buldhana
+Maharashtra | Chandrapur | Chandrapur
+Maharashtra | Osmanabad | Osmanabad
+Maharashtra | Dhule | Dhule
+Maharashtra | Gadchiroli | Gadchiroli
+Maharashtra | Gondia | Gondia
+Maharashtra | Hingoli | Hingoli
+Maharashtra | Jalgaon | Jalgaon
+Maharashtra | Jalna | Jalna
+Maharashtra | Kolhapur | Kolhapur
+Maharashtra | Latur | Latur
+Maharashtra | Mumbai City | Mumbai
+Maharashtra | Mumbai Suburban | Bandra (East)
+Maharashtra | Nanded | Nanded
+Maharashtra | Nandurbar | Nandurbar
+Maharashtra | Nagpur | Nagpur
+Maharashtra | Nashik | Nashik
+Maharashtra | Palghar | Palghar
+Maharashtra | Parbhani | Parbhani
+Maharashtra | Pune | Pune
+Maharashtra | Raigad | Alibag
+Maharashtra | Ratnagiri | Ratnagiri
+Maharashtra | Sangli | Sangli
+Maharashtra | Satara | Satara
+Maharashtra | Sindhudurg | Oros
+Maharashtra | Solapur | Solapur
+Maharashtra | Thane | Thane
+Maharashtra | Wardha | Wardha
+Maharashtra | Washim | Washim
+Maharashtra | Yavatmal | Yavatmal
+Manipur | Bishnupur | Bishnupur
+Manipur | Chandel | Chandel
+Manipur | Churachandpur | Churachandpur
+Manipur | Imphal East | Porompat
+Manipur | Imphal West | Lamphelpat
+Manipur | Jiribam | Jiribam
+Manipur | Kakching | Kakching
+Manipur | Kamjong | Kamjong
+Manipur | Kangpokpi | Kangpokpi
+Manipur | Noney | Noney (Longmai)
+Manipur | Pherzawl | Pherzawl
+Manipur | Senapati | Senapati
+Manipur | Tamenglong | Tamenglong
+Manipur | Tengnoupal | Tengnoupal
+Manipur | Thoubal | Thoubal
+Manipur | Ukhrul | Ukhrul
+Meghalaya | East Garo Hills | Williamnagar
+Meghalaya | East Jaintia Hills | Khliehriat
+Meghalaya | East Khasi Hills | Shillong
+Meghalaya | Eastern West Khasi Hills | Mairang
+Meghalaya | North Garo Hills | Resubelpara
+Meghalaya | Ri Bhoi | Nongpoh
+Meghalaya | South Garo Hills | Baghmara
+Meghalaya | South West Garo Hills | Ampati
+Meghalaya | South West Khasi Hills | Mawkyrwat
+Meghalaya | West Garo Hills | Tura
+Meghalaya | West Jaintia Hills | Jowai
+Meghalaya | West Khasi Hills | Nongstoin
+Mizoram | Aizawl | Aizawl
+Mizoram | Champhai | Champhai
+Mizoram | Hnahthial | Hnahthial
+Mizoram | Khawzawl | Khawzawl
+Mizoram | Kolasib | Kolasib
+Mizoram | Lawngtlai | Lawngtlai
+Mizoram | Lunglei | Lunglei
+Mizoram | Mamit | Mamit
+Mizoram | Saiha | Saiha
+Mizoram | Saitual | Saitual
+Mizoram | Serchhip | Serchhip
+Nagaland | Chümoukedima | Chümoukedima
+Nagaland | Dimapur | Dimapur
+Nagaland | Kiphire | Kiphire
+Nagaland | Kohima | Kohima
+Nagaland | Longleng | Longleng
+Nagaland | Mokokchung | Mokokchung
+Nagaland | Mon | Mon
+Nagaland | Niuland | Niuland
+Nagaland | Noklak | Noklak
+Nagaland | Peren | Peren
+Nagaland | Phek | Phek
+Nagaland | Shamator | Shamator
+Nagaland | Tseminyü | Tseminyü
+Nagaland | Tuensang | Tuensang
+Nagaland | Wokha | Wokha
+Nagaland | Zunheboto | Zunheboto
+Odisha | Angul | Angul
+Odisha | Boudh | Boudh
+Odisha | Bhadrak | Bhadrak
+Odisha | Balangir | Balangir
+Odisha | Bargarh | Bargarh
+Odisha | Balasore | Balasore
+Odisha | Cuttack | Cuttack
+Odisha | Debagarh | Debagarh
+Odisha | Dhenkanal | Dhenkanal
+Odisha | Ganjam | Chhatrapur
+Odisha | Gajapati | Paralakhemundi
+Odisha | Jharsuguda | Jharsuguda
+Odisha | Jajpur | Jajpur
+Odisha | Jagatsinghpur | Jagatsinghpur
+Odisha | Khordha | Khordha
+Odisha | Kendujhar | Kendujhar
+Odisha | Kalahandi | Bhawanipatna
+Odisha | Kandhamal | Phulbani
+Odisha | Koraput | Koraput
+Odisha | Kendrapara | Kendrapara
+Odisha | Malkangiri | Malkangiri
+Odisha | Mayurbhanj | Baripada
+Odisha | Nabarangpur | Nabarangpur
+Odisha | Nuapada | Nuapada
+Odisha | Nayagarh | Nayagarh
+Odisha | Puri | Puri
+Odisha | Rayagada | Rayagada
+Odisha | Sambalpur | Sambalpur
+Odisha | Subarnapur | Subarnapur
+Odisha | Sundargarh | Sundergarh
+Punjab | Amritsar | Amritsar
+Punjab | Barnala | Barnala
+Punjab | Bathinda | Bathinda
+Punjab | Faridkot | Faridkot
+Punjab | Fatehgarh Sahib | Fatehgarh Sahib
+Punjab | Fazilka | Fazilka
+Punjab | Firozpur | Firozpur
+Punjab | Gurdaspur | Gurdaspur
+Punjab | Hoshiarpur | Hoshiarpur
+Punjab | Jalandhar | Jalandhar
+Punjab | Kapurthala | Kapurthala
+Punjab | Ludhiana | Ludhiana
+Punjab | Malerkotla | Malerkotla
+Punjab | Mansa | Mansa
+Punjab | Moga | Moga
+Punjab | Pathankot | Pathankot
+Punjab | Patiala | Patiala
+Punjab | Rupnagar | Rupnagar
+Punjab | Sahibzada Ajit Singh Nagar | Sahibzada Ajit Singh Nagar
+Punjab | Sangrur | Sangrur
+Punjab | Shahid Bhagat Singh Nagar | Nawanshahr
+Punjab | Sri Muktsar Sahib | Sri Muktsar Sahib
+Punjab | Tarn Taran | Tarn Taran Sahib
+Rajasthan | Ajmer | Ajmer
+Rajasthan | Alwar | Alwar
+Rajasthan | Balotra | Balotra
+Rajasthan | Banswara | Banswara
+Rajasthan | Baran | Baran
+Rajasthan | Barmer | Barmer
+Rajasthan | Beawar | Beawar
+Rajasthan | Bharatpur | Bharatpur
+Rajasthan | Bhilwara | Bhilwara
+Rajasthan | Bikaner | Bikaner
+Rajasthan | Bundi | Bundi
+Rajasthan | Chittorgarh | Chittorgarh
+Rajasthan | Churu | Churu
+Rajasthan | Dausa | Dausa
+Rajasthan | Deeg | Deeg
+Rajasthan | Dholpur | Dholpur
+Rajasthan | Didwana Kuchaman | Didwana
+Rajasthan | Dungarpur | Dungarpur
+Rajasthan | Hanumangarh | Hanumangarh
+Rajasthan | Jaipur | Jaipur
+Rajasthan | Jaisalmer | Jaisalmer
+Rajasthan | Jalore | Jalore
+Rajasthan | Jhalawar | Jhalawar
+Rajasthan | Jhunjhunu | Jhunjhunu
+Rajasthan | Jodhpur | Jodhpur
+Rajasthan | Karauli | Karauli
+Rajasthan | Khairthal-Tijara | Khairthal
+Rajasthan | Kota | Kota
+Rajasthan | Kotputli-Behror | Kotputli
+Rajasthan | Nagaur | Nagaur
+Rajasthan | Pali | Pali
+Rajasthan | Phalodi | Phalodi
+Rajasthan | Pratapgarh | Pratapgarh
+Rajasthan | Rajsamand | Rajsamand
+Rajasthan | Salumbar | Salumbar
+Rajasthan | Sawai Madhopur | Sawai Madhopur
+Rajasthan | Sikar | Sikar
+Rajasthan | Sirohi | Sirohi
+Rajasthan | Sri Ganganagar | Sri Ganganagar
+Rajasthan | Tonk | Tonk
+Rajasthan | Udaipur | Udaipur
+Sikkim | Gangtok | Gangtok
+Sikkim | Gyalshing | Gyalshing
+Sikkim | Mangan | Mangan
+Sikkim | Namchi | Namchi
+Sikkim | Pakyong | Pakyong
+Sikkim | Soreng | Soreng
+Tamil Nadu | Ariyalur | Ariyalur
+Tamil Nadu | Chengalpattu | Chengalpattu
+Tamil Nadu | Chennai | Chennai
+Tamil Nadu | Coimbatore | Coimbatore
+Tamil Nadu | Cuddalore | Cuddalore
+Tamil Nadu | Dharmapuri | Dharmapuri
+Tamil Nadu | Dindigul | Dindigul
+Tamil Nadu | Erode | Erode
+Tamil Nadu | Kallakurichi | Kallakurichi
+Tamil Nadu | Kanchipuram | Kanchipuram
+Tamil Nadu | Kanyakumari | Nagercoil
+Tamil Nadu | Karur | Karur
+Tamil Nadu | Krishnagiri | Krishnagiri
+Tamil Nadu | Madurai | Madurai
+Tamil Nadu | Mayiladuthurai | Mayiladuthurai
+Tamil Nadu | Nagapattinam | Nagapattinam
+Tamil Nadu | Nilgiris | Ooty
+Tamil Nadu | Namakkal | Namakkal
+Tamil Nadu | Perambalur | Perambalur
+Tamil Nadu | Pudukkottai | Pudukkottai
+Tamil Nadu | Ramanathapuram | Ramanathapuram
+Tamil Nadu | Ranipet | Ranipettai
+Tamil Nadu | Salem | Salem
+Tamil Nadu | Sivaganga | Sivagangai
+Tamil Nadu | Tenkasi | Tenkasi
+Tamil Nadu | Tiruppur | Tiruppur
+Tamil Nadu | Tiruchirappalli | Tiruchirappalli
+Tamil Nadu | Theni | Theni
+Tamil Nadu | Tirunelveli | Tirunelveli
+Tamil Nadu | Thanjavur | Thanjavur
+Tamil Nadu | Thoothukudi | Thoothukudi
+Tamil Nadu | Tirupattur | Tirupattur
+Tamil Nadu | Tiruvallur | Tiruvallur
+Tamil Nadu | Tiruvarur | Thiruvarur
+Tamil Nadu | Tiruvannamalai | Tiruvannaamalai
+Tamil Nadu | Vellore | Vellore
+Tamil Nadu | Viluppuram | Viluppuram
+Tamil Nadu | Virudhunagar | Virudhunagar
+Telangana | Adilabad | Adilabad
+Telangana | Bhadradri Kothagudem | Kothagudem
+Telangana | Hanamkonda | Hanamkonda
+Telangana | Hyderabad | Hyderabad
+Telangana | Jagtial | Jagtial
+Telangana | Jangaon | Jangaon
+Telangana | Jayashankar Bhupalpally | Bhupalpally
+Telangana | Jogulamba Gadwal | Gadwal
+Telangana | Kamareddy | Kamareddy
+Telangana | Karimnagar | Karimnagar
+Telangana | Khammam | Khammam
+Telangana | Kumuram Bheem Asifabad | Asifabad
+Telangana | Mahabubabad | Mahabubabad
+Telangana | Mahbubnagar | Mahbubnagar
+Telangana | Mancherial | Mancherial
+Telangana | Medak | Medak
+Telangana | Medchal-Malkajgiri | Shamirpet
+Telangana | Mulugu | Mulugu
+Telangana | Nalgonda | Nalgonda
+Telangana | Nagarkurnool | Nagarkurnool
+Telangana | Narayanpet | Narayanpet
+Telangana | Nirmal | Nirmal
+Telangana | Nizamabad | Nizamabad
+Telangana | Peddapalli | Peddapalli
+Telangana | Rajanna Sircilla | Sircilla
+Telangana | Ranga Reddy | Hyderabad
+Telangana | Sangareddy | Sangareddy
+Telangana | Siddipet | Siddipet
+Telangana | Suryapet | Suryapet
+Telangana | Vikarabad | Vikarabad
+Telangana | Wanaparthy | Wanaparthy
+Telangana | Warangal | Warangal
+Telangana | Yadadri Bhuvanagiri | Bhongir
+Tripura | Dhalai | Ambassa
+Tripura | Gomati | Udaipur
+Tripura | Khowai | Khowai
+Tripura | North Tripura | Dharmanagar
+Tripura | Sepahijala | Bishramganj
+Tripura | South Tripura | Belonia
+Tripura | Unakoti | Kailashahar
+Tripura | West Tripura | Agartala
+Uttar Pradesh | Agra | Agra
+Uttar Pradesh | Aligarh | Aligarh
+Uttar Pradesh | Ambedkar Nagar | Akbarpur
+Uttar Pradesh | Amethi | Gauriganj
+Uttar Pradesh | Amroha | Amroha
+Uttar Pradesh | Auraiya | Auraiya
+Uttar Pradesh | Ayodhya | Ayodhya
+Uttar Pradesh | Azamgarh | Azamgarh
+Uttar Pradesh | Bagpat | Baghpat
+Uttar Pradesh | Bahraich | Bahraich
+Uttar Pradesh | Ballia | Ballia
+Uttar Pradesh | Balrampur | Balrampur
+Uttar Pradesh | Banda | Banda
+Uttar Pradesh | Barabanki | Barabanki
+Uttar Pradesh | Bareilly | Bareilly
+Uttar Pradesh | Basti | Basti
+Uttar Pradesh | Bhadohi | Gyanpur
+Uttar Pradesh | Bijnor | Bijnor
+Uttar Pradesh | Budaun | Budaun
+Uttar Pradesh | Bulandshahr | Bulandshahr
+Uttar Pradesh | Chandauli | Chandauli
+Uttar Pradesh | Chitrakoot | Karwi
+Uttar Pradesh | Deoria | Deoria
+Uttar Pradesh | Etah | Etah
+Uttar Pradesh | Etawah | Etawah
+Uttar Pradesh | Farrukhabad | Fatehgarh
+Uttar Pradesh | Fatehpur | Fatehpur
+Uttar Pradesh | Firozabad | Firozabad
+Uttar Pradesh | Gautam Buddha Nagar | Noida
+Uttar Pradesh | Ghaziabad | Ghaziabad
+Uttar Pradesh | Ghazipur | Ghazipur
+Uttar Pradesh | Gonda | Gonda
+Uttar Pradesh | Gorakhpur | Gorakhpur
+Uttar Pradesh | Hamirpur | Hamirpur
+Uttar Pradesh | Hapur | Hapur
+Uttar Pradesh | Hardoi | Hardoi
+Uttar Pradesh | Hathras | Hathras
+Uttar Pradesh | Jalaun | Orai
+Uttar Pradesh | Jaunpur | Jaunpur
+Uttar Pradesh | Jhansi | Jhansi
+Uttar Pradesh | Kannauj | Kannauj
+Uttar Pradesh | Kanpur Dehat | Akbarpur
+Uttar Pradesh | Kanpur Nagar | Kanpur
+Uttar Pradesh | Kasganj | Kasganj
+Uttar Pradesh | Kaushambi | Manjhanpur
+Uttar Pradesh | Kushinagar | Padrauna
+Uttar Pradesh | Lakhimpur Kheri | Lakhimpur
+Uttar Pradesh | Lalitpur | Lalitpur
+Uttar Pradesh | Lucknow | Lucknow
+Uttar Pradesh | Maharajganj | Maharajganj
+Uttar Pradesh | Mahoba | Mahoba
+Uttar Pradesh | Mainpuri | Mainpuri
+Uttar Pradesh | Mathura | Mathura
+Uttar Pradesh | Mau | Mau
+Uttar Pradesh | Meerut | Meerut
+Uttar Pradesh | Mirzapur | Mirzapur
+Uttar Pradesh | Moradabad | Moradabad
+Uttar Pradesh | Muzaffarnagar | Muzaffarnagar
+Uttar Pradesh | Pilibhit | Pilibhit
+Uttar Pradesh | Pratapgarh | Pratapgarh
+Uttar Pradesh | Prayagraj | Prayagraj
+Uttar Pradesh | Raebareli | Raebareli
+Uttar Pradesh | Rampur | Rampur
+Uttar Pradesh | Saharanpur | Saharanpur
+Uttar Pradesh | Sambhal | Sambhal
+Uttar Pradesh | Sant Kabir Nagar | Khalilabad
+Uttar Pradesh | Shahjahanpur | Shahjahanpur
+Uttar Pradesh | Shamli | Shamli
+Uttar Pradesh | Shravasti | Shravasti
+Uttar Pradesh | Siddharthnagar | Naugarh
+Uttar Pradesh | Sitapur | Sitapur
+Uttar Pradesh | Sonbhadra | Robertsganj
+Uttar Pradesh | Sultanpur | Sultanpur
+Uttar Pradesh | Unnao | Unnao
+Uttar Pradesh | Varanasi | Varanasi
+Uttarakhand | Almora | Almora
+Uttarakhand | Bageshwar | Bageshwar
+Uttarakhand | Chamoli | Gopeshwar
+Uttarakhand | Champawat | Champawat
+Uttarakhand | Dehradun | Dehradun
+Uttarakhand | Haridwar | Haridwar
+Uttarakhand | Nainital | Nainital
+Uttarakhand | Pauri Garhwal | Pauri
+Uttarakhand | Pithoragarh | Pithoragarh
+Uttarakhand | Rudraprayag | Rudraprayag
+Uttarakhand | Tehri Garhwal | New Tehri
+Uttarakhand | Udham Singh Nagar | Rudrapur
+Uttarakhand | Uttarkashi | Uttarkashi
+West Bengal | Alipurduar | Alipurduar
+West Bengal | Bankura | Bankura
+West Bengal | Birbhum | Suri
+West Bengal | Cooch Behar | Cooch Behar
+West Bengal | Dakshin Dinajpur | Balurghat
+West Bengal | Darjeeling | Darjeeling
+West Bengal | Hooghly | Chinsurah
+West Bengal | Howrah | Howrah
+West Bengal | Jalpaiguri | Jalpaiguri
+West Bengal | Jhargram | Jhargram
+West Bengal | Kalimpong | Kalimpong
+West Bengal | Kolkata | Kolkata
+West Bengal | Maldah | English Bazar
+West Bengal | Murshidabad | Baharampur
+West Bengal | Nadia | Krishnanagar
+West Bengal | North 24 Parganas | Barasat
+West Bengal | Paschim Bardhaman | Asansol
+West Bengal | Paschim Medinipur | Midnapore
+West Bengal | Purba Bardhaman | Bardhaman
+West Bengal | Purba Medinipur | Tamluk
+West Bengal | Purulia | Purulia
+West Bengal | South 24 Parganas | Alipore
+West Bengal | Uttar Dinajpur | Raiganj
+Andaman and Nicobar | Nicobar | Car Nicobar
+Andaman and Nicobar | North and Middle Andaman | Mayabunder
+Andaman and Nicobar | South Andaman | Port Blair
+Chandigarh | Chandigarh | Chandigarh
+Dadra and Nagar Haveli and Daman and Diu | Dadra and Nagar Haveli | Silvassa
+Dadra and Nagar Haveli and Daman and Diu | Daman | Daman
+Dadra and Nagar Haveli and Daman and Diu | Diu | Diu
+Jammu and Kashmir | Anantnag | Anantnag
+Jammu and Kashmir | Budgam | Budgam
+Jammu and Kashmir | Bandipore | Bandipore
+Jammu and Kashmir | Baramulla | Baramulla
+Jammu and Kashmir | Doda | Doda
+Jammu and Kashmir | Ganderbal | Ganderbal
+Jammu and Kashmir | Jammu | Jammu
+Jammu and Kashmir | Kathua | Kathua
+Jammu and Kashmir | Kishtwar | Kishtwar
+Jammu and Kashmir | Kulgam | Kulgam
+Jammu and Kashmir | Kupwara | Kupwara
+Jammu and Kashmir | Poonch | Poonch
+Jammu and Kashmir | Pulwama | Pulwama
+Jammu and Kashmir | Rajouri | Rajouri
+Jammu and Kashmir | Ramban | Ramban
+Jammu and Kashmir | Reasi | Reasi
+Jammu and Kashmir | Samba | Samba
+Jammu and Kashmir | Shopian | Shopian
+Jammu and Kashmir | Srinagar | Srinagar
+Jammu and Kashmir | Udhampur | Udhampur
+Ladakh | Kargil | Kargil
+Ladakh | Leh | Leh
+Ladakh | Drass | Drass
+Ladakh | Zanskar | Padum
+Ladakh | Nubra | Diskit
+Ladakh | Changthang | Nyoma
+Ladakh | Sham | Khalatse
+Ladakh | Sankoo | Sankoo
+Lakshadweep | Lakshadweep | Kavaratti
+Delhi | Central Delhi | Daryaganj
+Delhi | East Delhi | Preet Vihar
+Delhi | New Delhi | Connaught Place
+Delhi | North Delhi | Sadar Bazaar
+Delhi | North East Delhi | Seelampur
+Delhi | North West Delhi | Kanjhawala
+Delhi | Shahdara | Nand Nagri
+Delhi | South Delhi | Saket
+Delhi | South East Delhi | Defence Colony
+Delhi | South West Delhi | Vasant Vihar
+Delhi | West Delhi | Rajouri Garden
+Puducherry | Karaikal | Karaikal
+Puducherry | Mahé | Mahé
+Puducherry | Puducherry | Pondicherry
+Puducherry | Yanam | Yanam
